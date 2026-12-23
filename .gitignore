@@ -1,0 +1,19 @@
+# Byte-compiled / cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Model artifacts hasil training lokal (dihasilkan via `python3 train_pipeline.py`)
+artifacts/*.pkl
+artifacts/*.pt
+
+# OS / Editor files
+.DS_Store
+.vscode/
+.idea/
