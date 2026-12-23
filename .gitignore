@@ -1,17 +1,17 @@
-# Byte-compiled / cache Python
+# Byte-compiled / cache Python & Jupyter checkpoints
 __pycache__/
 *.py[cod]
 *$py.class
 .pytest_cache/
+.ipynb_checkpoints/
 
 # Virtual environments
 .venv/
 venv/
 env/
 
-# Model artifacts hasil training lokal (dihasilkan via `python3 train_pipeline.py`)
-artifacts/*.pkl
-artifacts/*.pt
+# Model artifacts sementara antar-notebook (dihasilkan otomatis saat menjalankan Notebook 01 - 05)
+artifacts/
 
 # OS / Editor files
 .DS_Store
